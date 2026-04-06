@@ -305,5 +305,4 @@ if __name__ == "__main__":
     print(f"  Health:   http://localhost:5000/api/health")
     print(f"  Admin:    http://localhost:5000/api/admin/inquiries?secret=nextech2024")
     print("="*55 + "\n")
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port)
+    app.run(debug=True, port=5000)
