@@ -128,7 +128,7 @@ def index():
 
 @app.route("/product_images/<path:filename>")
 def product_images(filename):
-    return send_from_directory("product_images", filename)
+    return send_from_directory("product_Images", filename)
 
 
 # ─────────────────────────────────────────────
