@@ -298,5 +298,11 @@ def health():
 #  Entry Point
 # ─────────────────────────────────────────────
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port)
+    print("\n" + "="*55)
+    print("  Nextech Fabricators Backend  -  Groq FREE Edition")
+    print("="*55)
+    print(f"  Website:  http://localhost:5000")
+    print(f"  Health:   http://localhost:5000/api/health")
+    print(f"  Admin:    http://localhost:5000/api/admin/inquiries?secret=nextech2024")
+    print("="*55 + "\n")
+    app.run(debug=True, port=5000)
